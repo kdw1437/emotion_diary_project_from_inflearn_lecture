@@ -4,6 +4,7 @@ import { DiaryStateContext} from "../App"
 import Header from "../components/Header"
 import Button from "../components/Button"
 import DiaryList from "../components/DiaryList"
+import usePageTitle from "../hooks/usePageTitle"
 
 //pivotDate는 state. 초기 상태가 현재 일자로 세팅됨. 그리고 setter 프로퍼티 설정됨.
 //getMonthlyData 함수는 두개의 패러미터를 받음. pivotDate state와 data
@@ -26,7 +27,7 @@ const getMonthlyData = (pivotDate, data) => {
 } 
 
 const Home = ()=>{
-
+    usePageTitle("감정 일기장")
     const data = useContext(DiaryStateContext);
 
     //Home 함수에서 pivotDate state와  setter 설정 (pivotDate의 초기값은 현재 날짜)

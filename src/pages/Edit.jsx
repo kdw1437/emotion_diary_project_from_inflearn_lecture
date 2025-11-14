@@ -4,6 +4,7 @@ import Button from "../components/Button"
 import Editor from "../components/Editor"
 import { useContext, useEffect, useState } from "react"
 import { DiaryDispatchContext, DiaryStateContext } from "../App"
+import usePageTitle from "../hooks/usePageTitle"
 
 const Edit=()=>{
     const params = useParams()
@@ -11,6 +12,7 @@ const Edit=()=>{
     const { onDelete, onUpdate } = useContext(DiaryDispatchContext)
     const data = useContext(DiaryStateContext)
     const [curDiaryItem, setCurDiaryItem] = useState();
+    usePageTitle(`${params.id}번 일기 수정`)
 
     // ✅ This is correct - navigation happens in useEffect
     useEffect(()=>{
