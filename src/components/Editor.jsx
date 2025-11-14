@@ -4,6 +4,7 @@ import Button from "../components/Button"
 import {useState, useEffect} from "react"
 import { useNavigate } from "react-router-dom"
 
+
 const emotionList = [
     {
         emotionId:1,
