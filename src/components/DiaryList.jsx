@@ -47,5 +47,7 @@ const DiaryList = ({data})=>{
         </div>
     </div>
 }
-
+//DiaryItem component 호출. ...item은 item객체와 DiaryItem의 prop 구조가 동일할 시, 고대로 넣어줌.
+//item.id로 해당하는 DiaryItem 컴포넌트 리턴함. 고로 sortedData에 해당하는 DiaryItem이 return되서
+//렌더링 된다.
 export default DiaryList
